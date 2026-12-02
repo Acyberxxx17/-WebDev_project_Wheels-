@@ -65,4 +65,68 @@ p{
   font-weight: bold;
     
 }
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: red;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+ 
+  margin-bottom: 10px;
+}
+
+.col-25 {
+  width: 25%;
+}
+
+.col-75 {
+  width: 75%;
+}
+
+label {
+  padding: 12px 12px 12px 0;
+  display: inline-block;
+}
+
+input[type=text],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+@media screen and (max-width: 600px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .col-25,
+  .col-75,
+  input[type=submit] {
+    width: 100%;
+  }
+}
+
     
