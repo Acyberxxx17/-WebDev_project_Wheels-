@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <nav>
+            <a class = "link" href = "home.html" >Home</a>
+            <a class = "link"href = "about.html" >About</a>
+            <a class = "link"href = "contact.html" >contact</a>
+        </nav>
+    <head>
+        <title> WHEELS ON FIRE </title> 
+        <link rel = "stylesheet" href="style.css"
+    </head>
+
+    <body>
+        <h1 id="h1">WHEELS ON FIRE</h1>
+        <h2>GET IN TOUCH </h2>
+        <script src="index.js"></script>
+
+    </body>
+
+    <div class="container">
+
+        <section>
+            <h3>Enter your contact details below:</h3>
+            <form name="myForm" onsubmit="validateForm()">
+
+                <div class="row">
+                    <div class="col-25">
+                        <!--first name-->
+                        <label for="fname"> First name:</label><br>
+                    </div>
+                    <div class="col-75">
+                        <input type="text" id="fname" name="fname"><br>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-25">
+                        <!--second name-->
+                        <label for="lname"> Last name:</label><br>
+                    </div>
+                    <div class="col-75">
+                        <input type="text" id="fname" name="fname"><br>
+                    </div> 
+                </div>
+
+                <div class="row">
+                    <div class="col-25">
+                <!--email-->
+                        <label for="email">Email:</label><br>
+                    </div>
+                    <div class="col-75">
+                        <input type="email" id="email" name="fname" placeholder="john@example.com" >
+                    </div>
+                </div>
+                
+  <             <div class="row">
+                    <div class="col-25">
+                <!--Inquiry-->
+                        <br><label for="cars">Reason for inquiry:</label><br>
+                    </div>
+                    <div class="col-75">
+                        <select name="inquiry" id="rfi">
+                        <option value="general">General</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="technical support">Technical support </option>
+                        </select>
+                    </div>
+                </div>
+                        
+            </form>
+        </section>
+    </div>
+         
+
+</html>
